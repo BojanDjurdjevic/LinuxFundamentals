@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# VirtualBox files
+*.vdi
+*.vmdk
+*.vhd
+*.vbox
+*.vbox-prev
+*.sav
+*.ova
+*.ovf
+*.iso
+
+# Private materials
+private/
+screenshots-private/
