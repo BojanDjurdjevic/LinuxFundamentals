@@ -1,0 +1,12 @@
+2026-05-13 08:30:12 Sarah_Chen Login SUCCESS Marketing
+2026-05-13 08:45:30 John_Doe File_Upload SUCCESS HR
+2026-05-13 09:12:05 Alex_Smith Database_Query FAILURE Engineering
+2026-05-13 10:00:44 Marko Login SUCCESS IT
+2026-05-13 10:05:19 Marko Password_Reset SUCCESS IT
+2026-05-13 11:20:55 Elena_V Access_Request DENIED Finance
+2026-05-13 12:00:01 System_Bot Backup_Start SUCCESS Operations
+2026-05-13 13:45:22 David_Wu Logout SUCCESS Sales
+2026-05-13 14:10:11 Sarah_Chen Edit_Page SUCCESS Marketing
+2026-05-13 14:33:37 Maria_G Login FAILURE Finance
+2026-05-13 15:50:18 Alex_Smith Server_Reboot SUCCESS Engineering
+2026-05-13 16:30:00 John_Doe Logout SUCCESS HR
